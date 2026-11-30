@@ -17,8 +17,8 @@
 7. GPS Add HSDB Pins 10, 32, 11, 33
 
 ## Typical HSDB 4 Wire Colors
-1. White/<Color> +VE (i.e. A)
-2. <Color>/White -VE (i.e. B)
+1. White/&lt;Color&gt; +VE (i.e. A)
+2. &lt;Color&gt;/White -VE (i.e. B)
 3. Blue is 1st, Orange is 2nd
 
 From Manual
